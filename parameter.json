@@ -1,0 +1,50 @@
+{
+  "g": 9.81,
+  "panjang_lintasan_m": 2.0,
+  "massa_kg": 0.5,
+  "jari_jari_m": 0.04,
+  "sudut_derajat": [
+    5,
+    10,
+    15
+  ],
+  "bentuk": {
+    "Bola pejal": 0.4,
+    "Silinder pejal": 0.5,
+    "Cincin": 1.0
+  },
+  "mu_s": 0.3,
+  "mu_k": 0.25,
+  "dt": 0.0001,
+  "dt_konvergensi": [
+    0.01,
+    0.005,
+    0.001,
+    0.0005,
+    0.0001,
+    5e-05
+  ],
+  "bentuk_konvergensi": "Silinder pejal",
+  "sudut_konvergensi_derajat": 10,
+  "mu_s_sapuan": [
+    0.1,
+    1.0
+  ],
+  "sensor": {
+    "sudut_uji_derajat": 10,
+    "jumlah_ulangan": 5000,
+    "seed": 42,
+    "skenario": [
+      {
+        "nama": "Stopwatch tangan + penggaris sudut",
+        "sigma_waktu_s": 0.05,
+        "sigma_sudut_derajat": 0.5
+      },
+      {
+        "nama": "Photogate + inklinometer ponsel",
+        "sigma_waktu_s": 0.001,
+        "sigma_sudut_derajat": 0.1
+      }
+    ]
+  }
+}
