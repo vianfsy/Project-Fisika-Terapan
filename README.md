@@ -1,5 +1,5 @@
 # Project-Fisika-Terapan
-Project Fisika Terapan_Oktavian Fasya Dwi Kurniawan (2042261009)_Niratih Khoirun Niswah (2042261074)_1A 
+Project Fisika Terapan_Oktavian Fasya Dwi Kurniawan(2042261009)_Niratih Khoirun Niswah(2042261074)_1A 
 
 Dosen Pembimbing: Ahmad Radhy, S.Si, M.Si 
 
