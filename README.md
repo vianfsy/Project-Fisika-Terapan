@@ -1,8 +1,6 @@
 # Project-Fisika-Terapan
 Project Fisika Terapan_Oktavian Fasya Dwi Kurniawan_Niratih Khoirun Niswah_1A 
-
 NRP: 2042261009_2042261074. 
-
 Dosen Pembimbing: Ahmad Radhy, S.Si, M.Si 
 
 Simulasi Gerak Menggelinding pada Bidang Miring
