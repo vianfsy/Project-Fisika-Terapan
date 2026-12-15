@@ -18,8 +18,7 @@ Simulasi bola pejal, silinder pejal, dan cincin yang menggelinding tanpa slip pa
 | `Simulasi_Python.py` | Simulasi utama, hasil ke folder `hasil/` |
 | `Simulasi_Matlab.m` | Uji validitas di MATLAB |
 | `parameter.json` | Parameter simulasi |
-| `laporan_latex/main_twoline.tex` | Sumber paper format IEEE (dua kolom) |
-| `laporan_latex/main_oneline.tex` | Sumber paper format MDPI (satu kolom) |
+| `laporan_latex/main_oneline.tex` | Sumber paper (format MDPI) |
 | `laporan_latex/Simulasi_Python_Data.py` | Menyiapkan data, tabel, dan angka paper |
 | `laporan_latex/Simulasi_Python_Interaktif.py` | Simulasi interaktif |
 | `laporan_latex/gnuplot/Simulasi_Gnuplot.gp` | Grafik untuk paper |
@@ -38,13 +37,11 @@ python Simulasi_Python.py
 cd laporan_latex
 python Simulasi_Python_Data.py
 gnuplot gnuplot/Simulasi_Gnuplot.gp
-pdflatex main_twoline.tex
-pdflatex main_twoline.tex
 pdflatex main_oneline.tex
 pdflatex main_oneline.tex
 ```
 
-Hasilnya `main_twoline.pdf` (format IEEE) dan `main_oneline.pdf` (format MDPI). Setiap berkas dikompilasi dua kali supaya nomor gambar, tabel, dan referensi terisi.
+Hasilnya `main_oneline.pdf` (format MDPI). Berkas dikompilasi dua kali supaya nomor gambar, tabel, dan referensi terisi.
 
 ## Uji validitas MATLAB
 
