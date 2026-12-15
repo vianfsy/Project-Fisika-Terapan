@@ -56,11 +56,30 @@
 \noindent\textbf{Kata kunci:} dinamika rotasi; menggelinding tanpa slip; bidang miring; simulasi Python; sensor
 
 \section{Pendahuluan}
+\subsection{Latar Belakang}
 Roda, rol, dan bola yang menggelinding adalah elemen umum pada sistem mekanik dan instrumentasi. Pada benda yang menggelinding, energi potensial berubah menjadi energi kinetik translasi dan rotasi sekaligus, sehingga percepatan ditentukan oleh distribusi massa benda dan bukan hanya oleh sudut lintasan \cite{radhy,openstax}. Pada instrumen yang menghitung kecepatan dari putaran roda, hubungan $v=\omega r$ hanya berlaku bila tidak ada slip, sehingga slip dan galat jari-jari langsung menjadi galat bacaan.
 
 Gerak menggelinding pada bidang miring telah banyak dikaji. Puttharugsa dkk.\ \cite{puttharugsa} memasang giroskop ponsel pada silinder berongga dan melaporkan bahwa hasil eksperimen sesuai dengan model teoretis yang lazim diajarkan. Wattanayotin dkk.\ \cite{wattanayotin} memakai kompas digital ponsel untuk kasus serupa, sedangkan Yan dkk.\ \cite{yan} mengkaji variasi koefisien gesek pada silinder yang menggelinding di papan miring.
 
-Makalah ini melengkapi kajian tersebut dari sisi komputasi dan instrumentasi. Pertanyaan kasusnya: bagaimana bentuk benda dan sudut bidang miring memengaruhi percepatan serta waktu tempuh sepanjang 2 m, pada sudut berapa benda mulai slip, dan alat ukur apa yang cukup teliti untuk membedakan bentuk benda?
+Makalah ini melengkapi kajian tersebut dari sisi komputasi dan instrumentasi.
+
+\subsection{Rumusan Masalah}
+Berdasarkan uraian tersebut, rumusan masalah makalah ini adalah sebagai berikut.
+\begin{enumerate}
+\item Bagaimana bentuk benda (bola pejal, silinder pejal, cincin) dan sudut bidang miring ($5^\circ$, $10^\circ$, $15^\circ$) memengaruhi percepatan dan waktu tempuh sepanjang 2 m?
+\item Seberapa akurat simulasi numerik dibandingkan solusi analitik, ditinjau dari galat waktu tempuh, kekekalan energi, dan orde konvergensi?
+\item Pada sudut berapa benda mulai slip untuk $\mu_s=0{,}30$?
+\item Alat ukur apa yang cukup teliti untuk membedakan bentuk benda?
+\end{enumerate}
+
+\subsection{Tujuan}
+Tujuan makalah ini adalah sebagai berikut.
+\begin{enumerate}
+\item Menurunkan model percepatan benda menggelinding tanpa slip dan membandingkan hasilnya untuk tiga bentuk benda pada tiga sudut.
+\item Membangun simulasi Python dan memverifikasinya terhadap solusi analitik melalui uji galat, energi, dan konvergensi.
+\item Menentukan sudut kritis slip untuk tiap bentuk benda.
+\item Menilai kecukupan stopwatch dan photogate dalam membedakan bentuk benda melalui simulasi Monte Carlo.
+\end{enumerate}
 
 \section{Dasar Teori}
 Benda homogen bermassa $m$ dan berjari-jari $r$ memiliki momen inersia $I=k\,m\,r^{2}$ dengan $k=2/5$ untuk bola pejal, $1/2$ untuk silinder pejal, dan $1$ untuk cincin \cite{radhy,openstax}. Hambatan guling dan hambatan udara diabaikan. Benda dilepas dari diam pada bidang miring bersudut $\theta$; gaya yang bekerja ditunjukkan pada Gambar~\ref{fig:fbd}. Hukum kedua Newton sepanjang bidang dan persamaan torsi terhadap pusat massa memberikan
