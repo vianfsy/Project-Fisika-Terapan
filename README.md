@@ -3,7 +3,7 @@ Project Fisika Terapan_Oktavian Fasya Dwi Kurniawan(2042261009)_Niratih Khoirun 
 
 Dosen Pembimbing: Ahmad Radhy, S.Si, M.Si 
 
-Simulasi Gerak Menggelinding pada Bidang Miring
+Dinamika Rotasi: Simulasi Gerak Menggelinding pada Bidang Miring
 Fisika Terapan
 
 Isi
